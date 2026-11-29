@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | SchoolPro</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="login-container">
+
+    <div class="login-left">
+        <div class="brand">
+            <div class="brand-icon">🎓</div>
+            <h1>SchoolPro</h1>
+            <p>School Management System</p>
+        </div>
+
+        <div class="welcome">
+            <h2>Welcome Back!</h2>
+            <p>
+                Manage your school activities, students,
+                teachers and academic records from one place.
+            </p>
+        </div>
+
+        <div class="login-footer">
+            © 2026 SchoolPro. All Rights Reserved.
+        </div>
+    </div>
+
+    <div class="login-right">
+
+        <div class="login-box">
+
+            <div class="mobile-logo">🎓 SchoolPro</div>
+
+            <div class="login-heading">
+                <h2>Admin Login</h2>
+                <p>Please enter your credentials to continue.</p>
+            </div>
+
+            <form id="loginForm">
+
+                <label for="username">Username</label>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter your username"
+                    autocomplete="username"
+                    required
+                >
+
+                <label for="password">Password</label>
+
+                <div class="password-box">
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button type="button"
+                        id="togglePassword"
+                        class="show-password">
+                        Show
+                    </button>
+                </div>
+
+                <div id="errorMessage" class="error-message"></div>
+
+                <button type="submit" class="login-btn">
+                    Login to Dashboard →
+                </button>
+
+            </form>
+
+            <div class="login-info">
+                <p>🔒 Authorized Admin Access Only</p>
+            </div>
+
+            <div class="demo-credentials">
+                <h4>Demo Login Credentials</h4>
+                <p>Username: <strong>admin</strong></p>
+                <p>Password: <strong>Admin@123</strong></p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>
